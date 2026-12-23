@@ -1,0 +1,896 @@
+{
+ "version": "v2-bonsai-default-1",
+ "scene": "bonsai",
+ "source": "splat_data/bonsai/manifest.json",
+ "source_sha256": "7829e0baccc72afdaa8f1c25b26f11f7d5811dc096f155c39f85a72467d1a956",
+ "policy": "all_39_tiles_target_lod_6",
+ "lod_mapping": {
+  "1": "base",
+  "2": "enh1",
+  "3": "enh2",
+  "4": "enh3",
+  "5": "enh4",
+  "6": "enh5"
+ },
+ "lmax": 6,
+ "dnorm_default": 80,
+ "scene_diagonal": 79.90481917245359,
+ "distance_from": {
+  "cameraPosition": [
+   0,
+   -8,
+   10
+  ],
+  "note": "static tie-break key, as the distance field in outdoor manifests"
+ },
+ "weight_note": "uniform 500 (outdoor default); bonsai has no distance-weight tiers",
+ "n_items": 39,
+ "n_objects_nominal": 234,
+ "n_objects": 222,
+ "n_bytes": 37028512,
+ "absent_objects": [
+  "tile_20_6_4:2",
+  "tile_20_5_6:2",
+  "tile_20_7_4:2",
+  "tile_20_7_4:3",
+  "tile_20_7_4:4",
+  "tile_20_5_7:2",
+  "tile_20_5_7:3",
+  "tile_20_3_4:2",
+  "tile_20_7_0:2",
+  "tile_20_7_0:3",
+  "tile_20_7_0:4",
+  "tile_20_0_3:2"
+ ],
+ "objects_sha256": "c437d19474612a62e9bcf07299ab9c9594b51c809169fc632ddd3e27d4401ebe",
+ "scene_objects_total": 222,
+ "scene_bytes_total": 37028512,
+ "items": [
+  {
+   "tile_id": "tile_20_5_4",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 15.434458412039797,
+   "rank": 1,
+   "is_critical": false,
+   "center": [
+    -1.8057252168655396,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 2176
+  },
+  {
+   "tile_id": "tile_20_6_4",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 15.506204788721863,
+   "rank": 2,
+   "is_critical": false,
+   "center": [
+    -1.8057252168655396,
+    6.885963201522827,
+    13.948397517204285
+   ],
+   "layers_present": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 640
+  },
+  {
+   "tile_id": "tile_20_5_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 17.008924626429845,
+   "rank": 3,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 1655744
+  },
+  {
+   "tile_id": "tile_20_6_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 17.074056267459305,
+   "rank": 4,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    13.948397517204285
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 1083136
+  },
+  {
+   "tile_id": "tile_20_5_6",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 17.94267391159388,
+   "rank": 5,
+   "is_critical": false,
+   "center": [
+    9.32618272304535,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 736
+  },
+  {
+   "tile_id": "tile_20_4_4",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 18.752904698879703,
+   "rank": 6,
+   "is_critical": false,
+   "center": [
+    -1.8057252168655396,
+    6.885963201522827,
+    -1.2613893747329712
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 4352
+  },
+  {
+   "tile_id": "tile_20_7_4",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 18.92963486376979,
+   "rank": 7,
+   "is_critical": false,
+   "center": [
+    -1.8057252168655396,
+    6.885963201522827,
+    21.553290963172913
+   ],
+   "layers_present": [
+    1,
+    5,
+    6
+   ],
+   "bytes": 128
+  },
+  {
+   "tile_id": "tile_20_5_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 20.05851975130475,
+   "rank": 8,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 1467104
+  },
+  {
+   "tile_id": "tile_20_4_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 20.068693159243082,
+   "rank": 9,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    -1.2613893747329712
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 4008224
+  },
+  {
+   "tile_id": "tile_20_6_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 20.113778737230792,
+   "rank": 10,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    13.948397517204285
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 2330560
+  },
+  {
+   "tile_id": "tile_20_7_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 20.233934035432515,
+   "rank": 11,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    21.553290963172913
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 12992
+  },
+  {
+   "tile_id": "tile_20_5_7",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 21.371420125887344,
+   "rank": 12,
+   "is_critical": false,
+   "center": [
+    14.892136693000793,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "bytes": 320
+  },
+  {
+   "tile_id": "tile_20_4_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 22.71107973623802,
+   "rank": 13,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    -1.2613893747329712
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 7194976
+  },
+  {
+   "tile_id": "tile_20_7_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 22.857226083148092,
+   "rank": 14,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    21.553290963172913
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 312256
+  },
+  {
+   "tile_id": "tile_20_5_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 24.027996160119542,
+   "rank": 15,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 941632
+  },
+  {
+   "tile_id": "tile_20_6_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 24.074145466610318,
+   "rank": 16,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    13.948397517204285
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 453216
+  },
+  {
+   "tile_id": "tile_20_3_4",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 24.099567868877156,
+   "rank": 17,
+   "is_critical": false,
+   "center": [
+    -1.8057252168655396,
+    6.885963201522827,
+    -8.8662828207016
+   ],
+   "layers_present": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 512
+  },
+  {
+   "tile_id": "tile_20_3_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 25.137028104793966,
+   "rank": 18,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    -8.8662828207016
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 4893824
+  },
+  {
+   "tile_id": "tile_20_4_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 26.28295127345858,
+   "rank": 19,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    -1.2613893747329712
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 3538048
+  },
+  {
+   "tile_id": "tile_20_7_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 26.40933867164004,
+   "rank": 20,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    21.553290963172913
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 332000
+  },
+  {
+   "tile_id": "tile_20_3_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 27.29305551980417,
+   "rank": 21,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    -8.8662828207016
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 3500544
+  },
+  {
+   "tile_id": "tile_20_5_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 28.536024101463077,
+   "rank": 22,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    6.343504071235657
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 13856
+  },
+  {
+   "tile_id": "tile_20_6_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 28.574893735516785,
+   "rank": 23,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    13.948397517204285
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 2240
+  },
+  {
+   "tile_id": "tile_20_3_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 30.33003897894544,
+   "rank": 24,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    -8.8662828207016
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 2222208
+  },
+  {
+   "tile_id": "tile_20_4_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 30.459047911770977,
+   "rank": 25,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    -1.2613893747329712
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 8512
+  },
+  {
+   "tile_id": "tile_20_7_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 30.568173663500804,
+   "rank": 26,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    21.553290963172913
+   ],
+   "layers_present": [
+    1,
+    5,
+    6
+   ],
+   "bytes": 160
+  },
+  {
+   "tile_id": "tile_20_2_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 31.25150760222019,
+   "rank": 27,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    -16.471176266670227
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 920384
+  },
+  {
+   "tile_id": "tile_20_2_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 33.01056535531522,
+   "rank": 28,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    -16.471176266670227
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 673056
+  },
+  {
+   "tile_id": "tile_20_3_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 34.01281135855888,
+   "rank": 29,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    -8.8662828207016
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 7232
+  },
+  {
+   "tile_id": "tile_20_2_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 35.56259003411836,
+   "rank": 30,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    -16.471176266670227
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 848032
+  },
+  {
+   "tile_id": "tile_20_1_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 37.90926115781109,
+   "rank": 31,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    -24.076069712638855
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 9728
+  },
+  {
+   "tile_id": "tile_20_2_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 38.751230715724844,
+   "rank": 32,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    -16.471176266670227
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 22752
+  },
+  {
+   "tile_id": "tile_20_1_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 39.37197961999162,
+   "rank": 33,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    -24.076069712638855
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 238208
+  },
+  {
+   "tile_id": "tile_20_1_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 41.534963152195914,
+   "rank": 34,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    -24.076069712638855
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 264000
+  },
+  {
+   "tile_id": "tile_20_1_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 44.295747381693815,
+   "rank": 35,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    -24.076069712638855
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 32768
+  },
+  {
+   "tile_id": "tile_20_0_3",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 44.86910122010129,
+   "rank": 36,
+   "is_critical": false,
+   "center": [
+    -7.371679186820984,
+    6.885963201522827,
+    -31.680963158607483
+   ],
+   "layers_present": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 512
+  },
+  {
+   "tile_id": "tile_20_0_2",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 46.11157058662833,
+   "rank": 37,
+   "is_critical": false,
+   "center": [
+    -12.937633156776428,
+    6.885963201522827,
+    -31.680963158607483
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 1600
+  },
+  {
+   "tile_id": "tile_20_0_1",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 47.97163043740376,
+   "rank": 38,
+   "is_critical": false,
+   "center": [
+    -18.503587126731873,
+    6.885963201522827,
+    -31.680963158607483
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 15840
+  },
+  {
+   "tile_id": "tile_20_0_0",
+   "target_lod": 6,
+   "weight": 500,
+   "distance": 50.38092296565641,
+   "rank": 39,
+   "is_critical": false,
+   "center": [
+    -24.069541096687317,
+    6.885963201522827,
+    -31.680963158607483
+   ],
+   "layers_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bytes": 14304
+  }
+ ]
+}

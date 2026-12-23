@@ -1,0 +1,2029 @@
+{
+  "scene": "bonsai",
+  "progressive": true,
+  "load_order": [
+    "base",
+    "enh1",
+    "enh2",
+    "enh3",
+    "enh4",
+    "enh5"
+  ],
+  "bounds": {
+    "min": [
+      -26.85251808166504,
+      -6.349106311798096,
+      -35.4834098815918
+    ],
+    "max": [
+      17.675113677978516,
+      20.12103271484375,
+      25.355737686157227
+    ]
+  },
+  "grid": [
+    8,
+    8
+  ],
+  "tile_zoom": 20,
+  "tiles": [
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_0_0_base.splat",
+      "url_suffix": "base/tile_20_0_0_base.splat",
+      "splat_count": 13,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_0_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_0_0_enh1.splat",
+      "splat_count": 14,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_0_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_0_0_enh2.splat",
+      "splat_count": 28,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_0_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_0_0_enh3.splat",
+      "splat_count": 56,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_0_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_0_0_enh4.splat",
+      "splat_count": 112,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_0_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_0_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_0_0_enh5.splat",
+      "splat_count": 224,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_0_1_base.splat",
+      "url_suffix": "base/tile_20_0_1_base.splat",
+      "splat_count": 15,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_0_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_0_1_enh1.splat",
+      "splat_count": 15,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_0_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_0_1_enh2.splat",
+      "splat_count": 31,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_0_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_0_1_enh3.splat",
+      "splat_count": 62,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_0_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_0_1_enh4.splat",
+      "splat_count": 124,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_0_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_0_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_0_1_enh5.splat",
+      "splat_count": 248,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_0_2_base.splat",
+      "url_suffix": "base/tile_20_0_2_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_0_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_0_2_enh1.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_0_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_0_2_enh2.splat",
+      "splat_count": 3,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_0_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_0_2_enh3.splat",
+      "splat_count": 6,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_0_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_0_2_enh4.splat",
+      "splat_count": 13,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_0_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_0_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_0_2_enh5.splat",
+      "splat_count": 25,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_0_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_0_3_base.splat",
+      "url_suffix": "base/tile_20_0_3_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_0_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_0_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_0_3_enh2.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_0_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_0_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_0_3_enh3.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_0_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_0_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_0_3_enh4.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_0_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_0_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_0_3_enh5.splat",
+      "splat_count": 8,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_1_0_base.splat",
+      "url_suffix": "base/tile_20_1_0_base.splat",
+      "splat_count": 32,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_1_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_1_0_enh1.splat",
+      "splat_count": 32,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_1_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_1_0_enh2.splat",
+      "splat_count": 64,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_1_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_1_0_enh3.splat",
+      "splat_count": 128,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_1_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_1_0_enh4.splat",
+      "splat_count": 256,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_1_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_1_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_1_0_enh5.splat",
+      "splat_count": 512,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_1_1_base.splat",
+      "url_suffix": "base/tile_20_1_1_base.splat",
+      "splat_count": 257,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_1_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_1_1_enh1.splat",
+      "splat_count": 258,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_1_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_1_1_enh2.splat",
+      "splat_count": 516,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_1_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_1_1_enh3.splat",
+      "splat_count": 1031,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_1_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_1_1_enh4.splat",
+      "splat_count": 2063,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_1_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_1_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_1_1_enh5.splat",
+      "splat_count": 4125,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_1_2_base.splat",
+      "url_suffix": "base/tile_20_1_2_base.splat",
+      "splat_count": 232,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_1_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_1_2_enh1.splat",
+      "splat_count": 233,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_1_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_1_2_enh2.splat",
+      "splat_count": 465,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_1_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_1_2_enh3.splat",
+      "splat_count": 931,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_1_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_1_2_enh4.splat",
+      "splat_count": 1861,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_1_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_1_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_1_2_enh5.splat",
+      "splat_count": 3722,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_1_3_base.splat",
+      "url_suffix": "base/tile_20_1_3_base.splat",
+      "splat_count": 9,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_1_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_1_3_enh1.splat",
+      "splat_count": 10,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_1_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_1_3_enh2.splat",
+      "splat_count": 19,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_1_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_1_3_enh3.splat",
+      "splat_count": 38,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_1_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_1_3_enh4.splat",
+      "splat_count": 76,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_1_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_1_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_1_3_enh5.splat",
+      "splat_count": 152,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_2_0_base.splat",
+      "url_suffix": "base/tile_20_2_0_base.splat",
+      "splat_count": 22,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_2_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_2_0_enh1.splat",
+      "splat_count": 22,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_2_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_2_0_enh2.splat",
+      "splat_count": 44,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_2_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_2_0_enh3.splat",
+      "splat_count": 89,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_2_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_2_0_enh4.splat",
+      "splat_count": 178,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_2_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_2_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_2_0_enh5.splat",
+      "splat_count": 356,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_2_1_base.splat",
+      "url_suffix": "base/tile_20_2_1_base.splat",
+      "splat_count": 828,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_2_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_2_1_enh1.splat",
+      "splat_count": 828,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_2_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_2_1_enh2.splat",
+      "splat_count": 1656,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_2_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_2_1_enh3.splat",
+      "splat_count": 3313,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_2_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_2_1_enh4.splat",
+      "splat_count": 6625,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_2_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_2_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_2_1_enh5.splat",
+      "splat_count": 13251,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_2_2_base.splat",
+      "url_suffix": "base/tile_20_2_2_base.splat",
+      "splat_count": 657,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_2_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_2_2_enh1.splat",
+      "splat_count": 657,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_2_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_2_2_enh2.splat",
+      "splat_count": 1315,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_2_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_2_2_enh3.splat",
+      "splat_count": 2629,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_2_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_2_2_enh4.splat",
+      "splat_count": 5258,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_2_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_2_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_2_2_enh5.splat",
+      "splat_count": 10517,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_2_3_base.splat",
+      "url_suffix": "base/tile_20_2_3_base.splat",
+      "splat_count": 898,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_2_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_2_3_enh1.splat",
+      "splat_count": 899,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_2_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_2_3_enh2.splat",
+      "splat_count": 1798,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_2_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_2_3_enh3.splat",
+      "splat_count": 3595,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_2_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_2_3_enh4.splat",
+      "splat_count": 7191,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_2_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_2_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_2_3_enh5.splat",
+      "splat_count": 14381,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_3_0_base.splat",
+      "url_suffix": "base/tile_20_3_0_base.splat",
+      "splat_count": 7,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_3_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_3_0_enh1.splat",
+      "splat_count": 7,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_3_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_3_0_enh2.splat",
+      "splat_count": 14,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_3_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_3_0_enh3.splat",
+      "splat_count": 28,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_3_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_3_0_enh4.splat",
+      "splat_count": 57,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_3_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_3_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_3_0_enh5.splat",
+      "splat_count": 113,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_3_1_base.splat",
+      "url_suffix": "base/tile_20_3_1_base.splat",
+      "splat_count": 2170,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_3_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_3_1_enh1.splat",
+      "splat_count": 2170,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_3_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_3_1_enh2.splat",
+      "splat_count": 4340,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_3_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_3_1_enh3.splat",
+      "splat_count": 8681,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_3_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_3_1_enh4.splat",
+      "splat_count": 17361,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_3_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_3_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_3_1_enh5.splat",
+      "splat_count": 34722,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_3_2_base.splat",
+      "url_suffix": "base/tile_20_3_2_base.splat",
+      "splat_count": 3418,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_3_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_3_2_enh1.splat",
+      "splat_count": 3419,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_3_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_3_2_enh2.splat",
+      "splat_count": 6837,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_3_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_3_2_enh3.splat",
+      "splat_count": 13674,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_3_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_3_2_enh4.splat",
+      "splat_count": 27348,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_3_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_3_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_3_2_enh5.splat",
+      "splat_count": 54696,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_3_3_base.splat",
+      "url_suffix": "base/tile_20_3_3_base.splat",
+      "splat_count": 4779,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_3_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_3_3_enh1.splat",
+      "splat_count": 4779,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_3_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_3_3_enh2.splat",
+      "splat_count": 9558,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_3_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_3_3_enh3.splat",
+      "splat_count": 19117,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_3_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_3_3_enh4.splat",
+      "splat_count": 38233,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_3_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_3_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_3_3_enh5.splat",
+      "splat_count": 76466,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_3_4",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_3_4_base.splat",
+      "url_suffix": "base/tile_20_3_4_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_3_4",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_3_4_enh2.splat",
+      "url_suffix": "enh2/tile_20_3_4_enh2.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_3_4",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_3_4_enh3.splat",
+      "url_suffix": "enh3/tile_20_3_4_enh3.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_3_4",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_3_4_enh4.splat",
+      "url_suffix": "enh4/tile_20_3_4_enh4.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_3_4",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_3_4_enh5.splat",
+      "url_suffix": "enh5/tile_20_3_4_enh5.splat",
+      "splat_count": 8,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_4_0_base.splat",
+      "url_suffix": "base/tile_20_4_0_base.splat",
+      "splat_count": 8,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_4_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_4_0_enh1.splat",
+      "splat_count": 8,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_4_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_4_0_enh2.splat",
+      "splat_count": 17,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_4_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_4_0_enh3.splat",
+      "splat_count": 33,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_4_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_4_0_enh4.splat",
+      "splat_count": 67,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_4_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_4_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_4_0_enh5.splat",
+      "splat_count": 133,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_4_1_base.splat",
+      "url_suffix": "base/tile_20_4_1_base.splat",
+      "splat_count": 3455,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_4_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_4_1_enh1.splat",
+      "splat_count": 3455,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_4_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_4_1_enh2.splat",
+      "splat_count": 6910,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_4_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_4_1_enh3.splat",
+      "splat_count": 13821,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_4_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_4_1_enh4.splat",
+      "splat_count": 27641,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_4_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_4_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_4_1_enh5.splat",
+      "splat_count": 55282,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_4_2_base.splat",
+      "url_suffix": "base/tile_20_4_2_base.splat",
+      "splat_count": 7026,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_4_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_4_2_enh1.splat",
+      "splat_count": 7026,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_4_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_4_2_enh2.splat",
+      "splat_count": 14053,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_4_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_4_2_enh3.splat",
+      "splat_count": 28105,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_4_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_4_2_enh4.splat",
+      "splat_count": 56211,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_4_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_4_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_4_2_enh5.splat",
+      "splat_count": 112422,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_4_3_base.splat",
+      "url_suffix": "base/tile_20_4_3_base.splat",
+      "splat_count": 3914,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_4_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_4_3_enh1.splat",
+      "splat_count": 3914,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_4_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_4_3_enh2.splat",
+      "splat_count": 7829,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_4_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_4_3_enh3.splat",
+      "splat_count": 15657,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_4_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_4_3_enh4.splat",
+      "splat_count": 31314,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_4_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_4_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_4_3_enh5.splat",
+      "splat_count": 62629,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_4_4_base.splat",
+      "url_suffix": "base/tile_20_4_4_base.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_4_4_enh1.splat",
+      "url_suffix": "enh1/tile_20_4_4_enh1.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_4_4_enh2.splat",
+      "url_suffix": "enh2/tile_20_4_4_enh2.splat",
+      "splat_count": 9,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_4_4_enh3.splat",
+      "url_suffix": "enh3/tile_20_4_4_enh3.splat",
+      "splat_count": 17,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_4_4_enh4.splat",
+      "url_suffix": "enh4/tile_20_4_4_enh4.splat",
+      "splat_count": 34,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_4_4",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_4_4_enh5.splat",
+      "url_suffix": "enh5/tile_20_4_4_enh5.splat",
+      "splat_count": 68,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_0_base.splat",
+      "url_suffix": "base/tile_20_5_0_base.splat",
+      "splat_count": 13,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_5_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_5_0_enh1.splat",
+      "splat_count": 14,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_0_enh2.splat",
+      "splat_count": 27,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_0_enh3.splat",
+      "splat_count": 54,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_0_enh4.splat",
+      "splat_count": 108,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_0_enh5.splat",
+      "splat_count": 217,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_1_base.splat",
+      "url_suffix": "base/tile_20_5_1_base.splat",
+      "splat_count": 919,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_5_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_5_1_enh1.splat",
+      "splat_count": 920,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_1_enh2.splat",
+      "splat_count": 1839,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_1_enh3.splat",
+      "splat_count": 3678,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_1_enh4.splat",
+      "splat_count": 7357,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_1_enh5.splat",
+      "splat_count": 14713,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_2_base.splat",
+      "url_suffix": "base/tile_20_5_2_base.splat",
+      "splat_count": 1432,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_5_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_5_2_enh1.splat",
+      "splat_count": 1433,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_2_enh2.splat",
+      "splat_count": 2865,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_2_enh3.splat",
+      "splat_count": 5731,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_2_enh4.splat",
+      "splat_count": 11462,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_2_enh5.splat",
+      "splat_count": 22924,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_3_base.splat",
+      "url_suffix": "base/tile_20_5_3_base.splat",
+      "splat_count": 1616,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_5_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_5_3_enh1.splat",
+      "splat_count": 1617,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_3_enh2.splat",
+      "splat_count": 3234,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_3_enh3.splat",
+      "splat_count": 6468,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_3_enh4.splat",
+      "splat_count": 12936,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_3_enh5.splat",
+      "splat_count": 25871,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_4_base.splat",
+      "url_suffix": "base/tile_20_5_4_base.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_5_4_enh1.splat",
+      "url_suffix": "enh1/tile_20_5_4_enh1.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_4_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_4_enh2.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_4_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_4_enh3.splat",
+      "splat_count": 9,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_4_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_4_enh4.splat",
+      "splat_count": 17,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_4",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_4_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_4_enh5.splat",
+      "splat_count": 34,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_6",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_6_base.splat",
+      "url_suffix": "base/tile_20_5_6_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_6",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_5_6_enh2.splat",
+      "url_suffix": "enh2/tile_20_5_6_enh2.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_5_6",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_6_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_6_enh3.splat",
+      "splat_count": 3,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_6",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_6_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_6_enh4.splat",
+      "splat_count": 6,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_6",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_6_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_6_enh5.splat",
+      "splat_count": 12,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_5_7",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_5_7_base.splat",
+      "url_suffix": "base/tile_20_5_7_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_5_7",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_5_7_enh3.splat",
+      "url_suffix": "enh3/tile_20_5_7_enh3.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_5_7",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_5_7_enh4.splat",
+      "url_suffix": "enh4/tile_20_5_7_enh4.splat",
+      "splat_count": 3,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_5_7",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_5_7_enh5.splat",
+      "url_suffix": "enh5/tile_20_5_7_enh5.splat",
+      "splat_count": 5,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_6_0_base.splat",
+      "url_suffix": "base/tile_20_6_0_base.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_6_0_enh1.splat",
+      "url_suffix": "enh1/tile_20_6_0_enh1.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_6_0_enh2.splat",
+      "url_suffix": "enh2/tile_20_6_0_enh2.splat",
+      "splat_count": 4,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_6_0_enh3.splat",
+      "url_suffix": "enh3/tile_20_6_0_enh3.splat",
+      "splat_count": 9,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_6_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_6_0_enh4.splat",
+      "splat_count": 18,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_6_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_6_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_6_0_enh5.splat",
+      "splat_count": 35,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_6_1_base.splat",
+      "url_suffix": "base/tile_20_6_1_base.splat",
+      "splat_count": 442,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_6_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_6_1_enh1.splat",
+      "splat_count": 443,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_6_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_6_1_enh2.splat",
+      "splat_count": 885,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_6_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_6_1_enh3.splat",
+      "splat_count": 1770,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_6_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_6_1_enh4.splat",
+      "splat_count": 3541,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_6_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_6_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_6_1_enh5.splat",
+      "splat_count": 7082,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_6_2_base.splat",
+      "url_suffix": "base/tile_20_6_2_base.splat",
+      "splat_count": 2275,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_6_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_6_2_enh1.splat",
+      "splat_count": 2276,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_6_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_6_2_enh2.splat",
+      "splat_count": 4552,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_6_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_6_2_enh3.splat",
+      "splat_count": 9104,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_6_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_6_2_enh4.splat",
+      "splat_count": 18208,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_6_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_6_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_6_2_enh5.splat",
+      "splat_count": 36415,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_6_3_base.splat",
+      "url_suffix": "base/tile_20_6_3_base.splat",
+      "splat_count": 1057,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_6_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_6_3_enh1.splat",
+      "splat_count": 1058,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_6_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_6_3_enh2.splat",
+      "splat_count": 2116,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_6_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_6_3_enh3.splat",
+      "splat_count": 4231,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_6_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_6_3_enh4.splat",
+      "splat_count": 8462,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_6_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_6_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_6_3_enh5.splat",
+      "splat_count": 16924,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_6_4",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_6_4_base.splat",
+      "url_suffix": "base/tile_20_6_4_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_6_4",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_6_4_enh2.splat",
+      "url_suffix": "enh2/tile_20_6_4_enh2.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_6_4",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_6_4_enh3.splat",
+      "url_suffix": "enh3/tile_20_6_4_enh3.splat",
+      "splat_count": 3,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_6_4",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_6_4_enh4.splat",
+      "url_suffix": "enh4/tile_20_6_4_enh4.splat",
+      "splat_count": 5,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_6_4",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_6_4_enh5.splat",
+      "url_suffix": "enh5/tile_20_6_4_enh5.splat",
+      "splat_count": 10,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_7_0",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_7_0_base.splat",
+      "url_suffix": "base/tile_20_7_0_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_7_0",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_7_0_enh4.splat",
+      "url_suffix": "enh4/tile_20_7_0_enh4.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_7_0",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_7_0_enh5.splat",
+      "url_suffix": "enh5/tile_20_7_0_enh5.splat",
+      "splat_count": 3,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_7_1_base.splat",
+      "url_suffix": "base/tile_20_7_1_base.splat",
+      "splat_count": 324,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_7_1_enh1.splat",
+      "url_suffix": "enh1/tile_20_7_1_enh1.splat",
+      "splat_count": 324,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_7_1_enh2.splat",
+      "url_suffix": "enh2/tile_20_7_1_enh2.splat",
+      "splat_count": 648,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_7_1_enh3.splat",
+      "url_suffix": "enh3/tile_20_7_1_enh3.splat",
+      "splat_count": 1297,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_7_1_enh4.splat",
+      "url_suffix": "enh4/tile_20_7_1_enh4.splat",
+      "splat_count": 2594,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_7_1",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_7_1_enh5.splat",
+      "url_suffix": "enh5/tile_20_7_1_enh5.splat",
+      "splat_count": 5188,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_7_2_base.splat",
+      "url_suffix": "base/tile_20_7_2_base.splat",
+      "splat_count": 304,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_7_2_enh1.splat",
+      "url_suffix": "enh1/tile_20_7_2_enh1.splat",
+      "splat_count": 305,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_7_2_enh2.splat",
+      "url_suffix": "enh2/tile_20_7_2_enh2.splat",
+      "splat_count": 610,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_7_2_enh3.splat",
+      "url_suffix": "enh3/tile_20_7_2_enh3.splat",
+      "splat_count": 1220,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_7_2_enh4.splat",
+      "url_suffix": "enh4/tile_20_7_2_enh4.splat",
+      "splat_count": 2440,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_7_2",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_7_2_enh5.splat",
+      "url_suffix": "enh5/tile_20_7_2_enh5.splat",
+      "splat_count": 4879,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_7_3_base.splat",
+      "url_suffix": "base/tile_20_7_3_base.splat",
+      "splat_count": 12,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "enh1",
+      "load_order": 1,
+      "filename": "tile_20_7_3_enh1.splat",
+      "url_suffix": "enh1/tile_20_7_3_enh1.splat",
+      "splat_count": 13,
+      "cumulative_ratio": 0.0625
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "enh2",
+      "load_order": 2,
+      "filename": "tile_20_7_3_enh2.splat",
+      "url_suffix": "enh2/tile_20_7_3_enh2.splat",
+      "splat_count": 25,
+      "cumulative_ratio": 0.125
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "enh3",
+      "load_order": 3,
+      "filename": "tile_20_7_3_enh3.splat",
+      "url_suffix": "enh3/tile_20_7_3_enh3.splat",
+      "splat_count": 51,
+      "cumulative_ratio": 0.25
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_7_3_enh4.splat",
+      "url_suffix": "enh4/tile_20_7_3_enh4.splat",
+      "splat_count": 102,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_7_3",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_7_3_enh5.splat",
+      "url_suffix": "enh5/tile_20_7_3_enh5.splat",
+      "splat_count": 203,
+      "cumulative_ratio": 1.0
+    },
+    {
+      "tile_id": "tile_20_7_4",
+      "layer": "base",
+      "load_order": 0,
+      "filename": "tile_20_7_4_base.splat",
+      "url_suffix": "base/tile_20_7_4_base.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.03125
+    },
+    {
+      "tile_id": "tile_20_7_4",
+      "layer": "enh4",
+      "load_order": 4,
+      "filename": "tile_20_7_4_enh4.splat",
+      "url_suffix": "enh4/tile_20_7_4_enh4.splat",
+      "splat_count": 1,
+      "cumulative_ratio": 0.5
+    },
+    {
+      "tile_id": "tile_20_7_4",
+      "layer": "enh5",
+      "load_order": 5,
+      "filename": "tile_20_7_4_enh5.splat",
+      "url_suffix": "enh5/tile_20_7_4_enh5.splat",
+      "splat_count": 2,
+      "cumulative_ratio": 1.0
+    }
+  ]
+}
