@@ -1,4 +1,4 @@
-# Reproduction check (review-v1)
+# Reproduction check (review-v2)
 
 ## Setup
 
@@ -30,3 +30,7 @@ they are described in items 8 and 9.
 
 All required items pass: the six Table 3 gains, the window figure data, and the full ablation table. The check is
 partial only where screenshots or raw runs would be needed (items 11 and 12).
+
+## Changes in review-v2
+
+Presentation only. Three plotting scripts changed: Fig. 3(b) legend and axis labels now read Serial, Measured and Layer-mean, matching the paper text; the Fig. 8 canvas is shorter; the Table 4 header names the matched blocks column "Blocks". No data file, analysis script or expected value changed, and the reproduction check above was repeated on a fresh copy of review-v2.

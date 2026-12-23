@@ -1,4 +1,4 @@
-# Anonymity and integrity check (review-v1)
+# Anonymity and integrity check (review-v2)
 
 The export was built from an explicit whitelist into a fresh directory outside any Git work tree. A scripted scan
 then checked every file name and the full text of every file. The search strings for personal names, user names,

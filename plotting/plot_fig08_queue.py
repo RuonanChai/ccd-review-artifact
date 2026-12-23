@@ -22,7 +22,7 @@ ARMS = [("L", "LOD-first", ps.COLOR["L"], ps.LINESTYLE["L"]),  # same dash as Fi
         ("FCDB", "Budget", "#117733", (0, (1, 1)))]
 T = np.linspace(-3.0, 30.0, 331)
 
-fig = plt.figure(figsize=(ps.COL_W, 1.45), layout="constrained")
+fig = plt.figure(figsize=(ps.COL_W, 1.36), layout="constrained")
 fig.get_layout_engine().set(w_pad=0.01, h_pad=0.01, wspace=0.05)
 axes = fig.subplots(1, 2, sharey=True)
 for ax, (sc, title) in zip(axes, [("outdoor", "(a) Outdoor, 100 Mb/s"), ("bonsai", "(b) Bonsai, 10 Mb/s")]):

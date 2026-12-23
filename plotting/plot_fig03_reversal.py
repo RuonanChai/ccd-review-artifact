@@ -90,7 +90,7 @@ lax.legend(handles=handles, loc="center", ncol=2, handlelength=1.0, columnspacin
 
 # (b) model
 groups = [("outdoor", "real", 0.0), ("outdoor", "uniform", 1.0), ("bonsai", "real", 2.4), ("bonsai", "uniform", 3.4)]
-disc = [("strict", "Strict", "#3A3A3A"), ("shared_layer", "Equal", "#A8A8A8"),
+disc = [("strict", "Serial", "#3A3A3A"), ("shared_layer", "Equal", "#A8A8A8"),
         ("smallest_first", "Smallest first", "#E4E4E4")]
 bw = 0.27
 for gi, (sc, sizes, gx) in enumerate(groups):
@@ -102,7 +102,7 @@ for gi, (sc, sizes, gx) in enumerate(groups):
         b.bar(x, sw.loc[sc, k], width=bw * 0.92, color=col, edgecolor=ps.TEXT, lw=0.7,
               hatch=None, label=lab if gi == 0 else None)
 b.set_xticks([g[2] for g in groups])
-b.set_xticklabels(["Real", "Uniform", "Real", "Uniform"])
+b.set_xticklabels(["Measured", "Layer-mean", "Measured", "Layer-mean"])
 b.tick_params(axis="x", length=0, pad=1)
 for x, sc in [(0.5, "outdoor"), (2.9, "bonsai")]:
     b.text(x, -0.27, scene(sc), transform=b.get_xaxis_transform(), ha="center", va="top", fontsize=ps.FS)

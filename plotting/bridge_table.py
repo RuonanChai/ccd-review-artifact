@@ -19,4 +19,4 @@ for k,name in labels.items():
         # revision 25: shade only the L-to-F increment column, including the small Bonsai 50 value
         cells.append(('\\cellcolor{gainblue}' if (a,c)==('L','FCD') else '')+cell)
     rows.append(' & '.join([name,str(n),*cells])+r' \\')
-(ps.ROOT/'paper'/'generated'/'tab_bridge.tex').write_text('\n'.join([r'\begin{tabular}{@{}lrrrr@{}}',r'\toprule',r'Scene, Mb/s & $n$ & P to L & L to C & P to C \\',r'\midrule',*rows,r'\bottomrule',r'\end{tabular}'])+'\n')
+(ps.ROOT/'paper'/'generated'/'tab_bridge.tex').write_text('\n'.join([r'\begin{tabular}{@{}lrrrr@{}}',r'\toprule',r'Scene, Mb/s & Blocks & P to L & L to C & P to C \\',r'\midrule',*rows,r'\bottomrule',r'\end{tabular}'])+'\n')
